@@ -7,6 +7,9 @@ I am a professional domino artist.
 I watch YouTube videos that imspire me to do something creative.
 I live in Canoga Park, CA.
 A fun fact about myself is that I like to create domino projects that appeals with beautiful colors, which is my inspiration.
+My favorite video games that I like to play in my electronic devices and computers is Car/Watercraft Rush, Candy Crush Saga, Nitro Type, and Minecraft.
+My favorite subject in school is Math because there are easy lessons and word problems. I like to display the numbers that is shown in the graph, table, or equation.
+I can solve equations, algebraic thinking, write expressions, ratios and proportions, and finding the percentage of a number.
 
 My favorite movie is Turning Red because I like how Mei-Mei deals with the emotions and the panda scenes.
 My favorite book is Diary of a Wimpy Kid because I like the drawings, how it relates to the family, and it teaches about school behavior skills.
