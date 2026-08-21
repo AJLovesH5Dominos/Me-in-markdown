@@ -17,7 +17,7 @@ Any new skills that I recently learned since middle school is College Education,
 Personal achievements that I received was being the student of the month, the Tony Vetersca award, the High Honors, and the Character award.
 Some goals that I have for the school year is to work on time management, staying organized, and get all A's in my classes.
 A sport that I'm engaged in joining is the basketball team. A physical activtity that I'm engaged in is the track and field.
-My top 5 songs that I like in this playlist is Die with a Smile by Bruno Mars, Party in the USA by Miley Cyrus, Baby by Justin Bieber, Soda Pop by SajaBoys, Golden by KPop Demon Hunters, Espresso by Sabrina Carpenter, Taste by Sabrina Carpenter, The Weeknd by Blinding Lights, Risk it All by Bruno Mars, So Easy (To Fall in Love) by Olivia Dean.
+My top 5 songs that I like in this playlist is Die with a Smile by Bruno Mars, Party in the USA by Miley Cyrus, Baby by Justin Bieber, Love by Keyshia Cole, Golden by KPop Demon Hunters, Espresso by Sabrina Carpenter, Taste by Sabrina Carpenter, The Weeknd by Blinding Lights, Risk it All by Bruno Mars, So Easy (To Fall in Love) by Olivia Dean.
 
 My favorite summer memory that I had during the last school year is being in the picture with my friends, participating in PAR events, and graduating 8th grade.
 My favorite summer experience was going to Six Flags and riding the thrill level rides.
